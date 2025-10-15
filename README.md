@@ -1,16 +1,44 @@
-# login_registration
+# 🔐 Flutter Login & Registration App
 
-A new Flutter project.
+## 🎯 **Objective**
+A simple yet modern Flutter project demonstrating **Login** and **Registration** functionality with **form validation**, **role-based navigation**, and **data storage using SharedPreferences**.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 **Features**
+✅ Login & Registration Screens  
+✅ Email and Password Validation  
+✅ Confirm Password Matching  
+✅ Smooth Navigation Between Screens  
+✅ Data Stored Temporarily using SharedPreferences  
+✅ Welcome Message on Successful Login  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📸 Screenshots  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<p align="center">
+  <img src="screenshots/11.png" height="380" />
+  <img src="screenshots/22.png" height="380" />
+  <img src="screenshots/33.png" height="380" />
+  <img src="screenshots/44.png" height="380" />
+  <img src="screenshots/55.png" height="380" />
+  <img src="screenshots/66.png" height="380" />
+  <img src="screenshots/77.png" height="380" />
+</p>
+</p>
+
+---
+
+## 🖥️ **Tech Stack**
+- **Language:** Dart  
+- **Framework:** Flutter  
+- **Storage:** SharedPreferences  
+
+---
+
+**Zubair Ahmed**  
+📍 *CoreTech Software House Internship – Task 5*  
+
+
+
